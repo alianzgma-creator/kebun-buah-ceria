@@ -1,0 +1,577 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    background: linear-gradient(120deg, #fff8d9, #e1ffe9);
+    color: #26334b;
+    min-height: 100vh;
+}
+
+.landing {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 35px;
+    padding: 55px 7%;
+    overflow: hidden;
+}
+
+.landing-content {
+    max-width: 560px;
+    flex: 1;
+}
+
+.brand {
+    color: #218c77;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.landing h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.15;
+    font-weight: 900;
+    margin-bottom: 22px;
+}
+
+.landing h1 span {
+    color: #e88b32;
+}
+
+.description {
+    font-size: 19px;
+    line-height: 1.7;
+    color: #52617a;
+    margin-bottom: 28px;
+}
+
+.name-form {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.name-form label {
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.name-form input {
+    width: 100%;
+    padding: 19px;
+    border: 2px solid #a8dfff;
+    border-radius: 17px;
+    font-size: 17px;
+    outline: none;
+    background: white;
+}
+
+.name-form input:focus {
+    border-color: #48b9e9;
+}
+
+.name-form button,
+.play-button {
+    display: inline-block;
+    text-align: center;
+    border: none;
+    background: linear-gradient(#ffcf36, #f2940a);
+    color: #633408;
+    padding: 19px;
+    border-radius: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    box-shadow: 0 7px 0 #bd680d;
+    transition: 0.2s;
+    margin-top: 12px;
+}
+
+.name-form button:hover,
+.play-button:hover {
+    transform: translateY(-3px);
+}
+
+.footer-text {
+    margin-top: 35px;
+    color: #328b73;
+    font-weight: bold;
+}
+
+.landing-illustration {
+    flex: 1;
+    max-width: 600px;
+    position: relative;
+    padding: 40px;
+}
+
+.sun {
+    font-size: 85px;
+    text-align: center;
+    margin-bottom: -15px;
+}
+
+.fruit-garden {
+    background: white;
+    padding: 35px 20px;
+    border-radius: 35px;
+    box-shadow: 0 12px 30px #b6d8bd;
+    text-align: center;
+    border: 5px solid #fff;
+}
+
+.garden-title {
+    font-size: 25px;
+    font-weight: bold;
+    color: #328b73;
+}
+
+.big-fruits {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 35px 5px;
+    background: #e9f9df;
+    border-radius: 25px;
+    margin-top: 20px;
+}
+
+.big-fruits span {
+    font-size: clamp(45px, 6vw, 75px);
+}
+
+.garden-ground {
+    font-size: 34px;
+    padding-top: 20px;
+}
+
+.floating-fruit {
+    position: absolute;
+    font-size: 45px;
+}
+
+.fruit-one {
+    top: 10px;
+    right: 5px;
+}
+
+.fruit-two {
+    bottom: 5px;
+    left: 5px;
+}
+
+.fruit-three {
+    bottom: 5px;
+    right: 0;
+}
+
+/* DASHBOARD */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.player {
+    background: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    color: #328b73;
+}
+
+.dashboard {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.dashboard h1 {
+    font-size: clamp(35px, 5vw, 55px);
+    margin-bottom: 15px;
+}
+
+.dashboard .description {
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+.game-card {
+    max-width: 420px;
+    background: white;
+    padding: 30px;
+    border: 4px solid #ffcf36;
+    border-radius: 30px;
+    margin: auto;
+    box-shadow: 0 10px 25px #dce8d5;
+}
+
+.game-picture {
+    background: #d8f8e9;
+    border-radius: 25px;
+    padding: 35px 10px;
+    font-size: 45px;
+    margin-bottom: 25px;
+}
+
+.level {
+    display: inline-block;
+    background: #d7f9e7;
+    color: #17835f;
+    border-radius: 20px;
+    padding: 8px 15px;
+    font-weight: bold;
+}
+
+.game-card h2 {
+    font-size: 27px;
+    margin: 20px 0 12px;
+}
+
+.game-card p {
+    line-height: 1.7;
+    color: #52617a;
+}
+
+.play-button {
+    width: 100%;
+    margin-top: 25px;
+}
+
+.back-link {
+    margin-top: 40px;
+}
+
+.back-link a {
+    color: #328b73;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 800px) {
+    .landing {
+        flex-direction: column;
+        padding: 35px 6%;
+    }
+
+    .landing-content,
+    .landing-illustration {
+        width: 100%;
+    }
+
+    .landing-illustration {
+        padding: 20px;
+    }
+
+    .dashboard-header {
+        justify-content: center;
+    }
+}
+
+
+/* GAME MENGHITUNG BUAH */
+
+.game-container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.game-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.game-top a {
+    color: #328b73;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.score-box {
+    background: #fff0bb;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-weight: bold;
+    color: #95600b;
+}
+
+.game-heading {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.game-heading span {
+    font-size: 65px;
+}
+
+.game-heading h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    color: #27896e;
+    margin: 10px;
+}
+
+.game-heading p {
+    color: #68758b;
+    font-size: 18px;
+}
+
+.question-card {
+    background: white;
+    border: 4px solid #c6efce;
+    border-radius: 30px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 25px #dce8d5;
+}
+
+.question-label {
+    background: #fff3d2;
+    padding: 18px;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #92621d;
+}
+
+.fruit-area {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 30px 10px;
+    min-height: 120px;
+    background: #effbea;
+    border-radius: 20px;
+    margin: 22px 0;
+}
+
+.fruit-item {
+    font-size: clamp(30px, 5vw, 48px);
+    animation: fruitPop 0.4s ease;
+}
+
+@keyframes fruitPop {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.question-card h2 {
+    margin: 20px 0;
+    color: #40516b;
+}
+
+.answer-area {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.answer-button {
+    width: 85px;
+    height: 75px;
+    border: 3px solid #a9dfb9;
+    background: #e5f9eb;
+    color: #267d51;
+    border-radius: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.answer-button:hover:not(:disabled) {
+    transform: translateY(-5px);
+    background: #c9f3d7;
+}
+
+.answer-button:disabled {
+    cursor: default;
+    opacity: 0.8;
+}
+
+.answer-button.correct {
+    background: #b6f0c5;
+    border-color: #35ad68;
+}
+
+.answer-button.wrong {
+    background: #ffe0df;
+    border-color: #ed8880;
+}
+
+.feedback {
+    margin: 25px 0 10px;
+    font-size: 19px;
+    font-weight: bold;
+    color: #328b73;
+    min-height: 30px;
+}
+
+.next-button,
+.home-button {
+    display: inline-block;
+    border: none;
+    background: #ffbd38;
+    color: #69420a;
+    border-radius: 30px;
+    padding: 17px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    margin: 12px;
+}
+
+.home-button {
+    background: #d7f4e2;
+    color: #28784c;
+}
+
+.result-card {
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 40px 25px;
+    background: white;
+    border: 4px solid #ffcf54;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.result-decoration {
+    font-size: 65px;
+}
+
+.result-card h1 {
+    color: #27896e;
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+.result-star {
+    font-size: 90px;
+    margin: 20px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .question-card {
+        padding: 15px;
+    }
+
+    .answer-button {
+        width: 65px;
+        height: 65px;
+    }
+
+    .fruit-area {
+        gap: 5px;
+    }
+}
+
+
+/* SISTEM LEVEL DAN HADIAH */
+
+.level-progress {
+    background: white;
+    border: 3px solid #c6efce;
+    padding: 18px 22px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+.level-progress > div:first-child {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-weight: bold;
+    color: #27896e;
+    margin-bottom: 12px;
+}
+
+.progress-track {
+    height: 13px;
+    background: #e7f3e8;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    width: 20%;
+    height: 100%;
+    background: linear-gradient(90deg, #64d69a, #ffcc45);
+    border-radius: 20px;
+    transition: width 0.4s;
+}
+
+#question-progress {
+    margin-top: 9px;
+    color: #75816f;
+    font-size: 14px;
+}
+
+.result-card {
+    animation: resultPop 0.5s ease;
+}
+
+@keyframes resultPop {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.result-card h1 {
+    line-height: 1.3;
+}
+
+#reward-message {
+    color: #328b73;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.result-card .next-button {
+    min-width: 210px;
+}
+
+#result-button:hover,
+.home-button:hover {
+    transform: translateY(-3px);
+}
+
+.fruit-area {
+    max-height: 350px;
+    overflow-y: auto;
+    align-content: flex-start;
+}
